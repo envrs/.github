@@ -12,12 +12,6 @@ filters:
   # To match repositories starting with 'GitOps.', use .equals or document .startsWith usage if supported by the policy engine.
   # Example of consistent usage (if .startsWith is supported and documented):
   # - repository.name.startsWith("GitOps.")
-  # To match repositories starting with 'GitOps.', use .equals or document .startsWith usage if supported by the policy engine.
-  # Example of consistent usage (if .startsWith is supported and documented):
-  # - repository.name.startsWith("GitOps.", StringComparison.InvariantCultureIgnoreCase)
-
-pull-request-quantifier:
-  enabled: true
 
 configuration:
   pullRequestQuantifier:

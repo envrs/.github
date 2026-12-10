@@ -7,9 +7,9 @@ description: "Config to check if a LICENSE file is present in a repository."
 # Repository selection filters
 resource: "repository"
 where:
-  - "# Exclude special repositories from the check"
-  - "!repository.name.equals(\"vscode-wiki\", StringComparison.InvariantCultureIgnoreCase)  # A special repo that mirrors vscode.wiki for contributions."
-  - "&& !repository.name.equals(\"winforms-designer\", StringComparison.InvariantCultureIgnoreCase)  # Private repo for third-party collaboration (VS Supplemental License)."
+  # Exclude special repositories from the check
+  - '!repository.name.equals("vscode-wiki", StringComparison.InvariantCultureIgnoreCase)'    # A special repo that mirrors vscode.wiki for contributions.
+  - '!repository.name.equals("winforms-designer", StringComparison.InvariantCultureIgnoreCase)'  # Private repo for third-party collaboration (VS Supplemental License).
 
 # Configuration
 # Policy enforcement configuration
@@ -31,9 +31,9 @@ configuration:
 
     # File matching patterns
     file:
-      - path: "license((-|_)([a-z0-9])*)*(\.[-_a-z0-9]+)*"
+      - path: 'license((-|_)([a-z0-9])*)*(\.[-_a-z0-9]+)*'
       # Matches LICENSE, LICENSE.md, LICENSE.txt, LICENSE-MIT, etc.
-      - path: "^LICENSE([._-][a-zA-Z0-9]+)*(\.[a-zA-Z0-9]+)?$"
+      - path: '^LICENSE([._-][a-zA-Z0-9]+)*(\.[a-zA-Z0-9]+)?$'
         ignoreCase: true
     # Issue reminder configuration
     issueReminder:
