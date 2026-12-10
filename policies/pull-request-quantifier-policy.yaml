@@ -1,15 +1,24 @@
+# Supported Syntax
+# Filters support the .equals method for consistency.
+# If .startsWith or other methods are supported by the policy engine, document their usage here or in a README.
+
 # Metadata
 name: "Pull Request Quantifier"
 description: "Quantifies pull requests based on repository rules."
 
-# Filters
-resource: "repository"
-where:
-  - repository.name.equals("PullRequestQuantifier", StringComparison.InvariantCultureIgnoreCase)
-  - repository.name.equals("GitOps", StringComparison.InvariantCultureIgnoreCase)
-  - repository.name.startsWith("GitOps.", StringComparison.InvariantCultureIgnoreCase)
+filters:
+  - repository.name.equals("PullRequestQuantifier")
+  - repository.name.equals("GitOps")
+  # To match repositories starting with 'GitOps.', use .equals or document .startsWith usage if supported by the policy engine.
+  # Example of consistent usage (if .startsWith is supported and documented):
+  # - repository.name.startsWith("GitOps.")
+  # To match repositories starting with 'GitOps.', use .equals or document .startsWith usage if supported by the policy engine.
+  # Example of consistent usage (if .startsWith is supported and documented):
+  # - repository.name.startsWith("GitOps.", StringComparison.InvariantCultureIgnoreCase)
 
-# Primitive Configuration
+pull-request-quantifier:
+  enabled: true
+
 configuration:
   pullRequestQuantifier:
     enabled: true
