@@ -1,25 +1,25 @@
 <p align="center">Connect With Us</p>
 <p align="center">
 <a href="https://discuss.khulnasoft.com/"><img alt="discourse_logo"
-src="https://github.com/khulnasoft/.github/blob/main/assets/social-icons/discourse.svg"></a>
+src="../assets/social-icons/discourse.svg"></a>
 &nbsp;
 <a href="mailto:community@khulnasoft.com"><img alt="email_logo"
-src="https://github.com/khulnasoft/.github/blob/main/assets/social-icons/email.svg"></a>
+src="../assets/social-icons/email.svg"></a>
 &nbsp;
 <a href="http://slack.khulnasoft.com/"><img alt="slack_logo"
-src="https://github.com/khulnasoft/.github/blob/main/assets/social-icons/slack.svg"></a>
+src="../assets/social-icons/slack.svg"></a>
 &nbsp;
 <a href="https://twitter.com/khulnasoft"><img alt="twitter_logo"
-src="https://github.com/khulnasoft/.github/blob/main/assets/social-icons/twitter.svg"></a>
+src="../assets/social-icons/twitter.svg"></a>
 &nbsp;
 <a href="https://github.com/khulnasoft"><img alt="github_logo"
-src="https://github.com/khulnasoft/.github/blob/main/assets/social-icons/github.svg"></a>
+src="../assets/social-icons/github.svg"></a>
 &nbsp;
 <a href="https://www.linkedin.com/company/khulnasoft"><img alt="linkedIn_logo"
-src="https://github.com/khulnasoft/.github/blob/main/assets/social-icons/linkedIn.svg"></a>
+src="../assets/social-icons/linkedIn.svg"></a>
 &nbsp;
 <a href="https://hub.docker.com/u/khulnasoft/"><img alt="docker_logo"
-src="https://github.com/khulnasoft/.github/blob/main/assets/social-icons/docker.svg"></a>
+src="../assets/social-icons/docker.svg"></a>
 </p>
 
 <p align="center">
